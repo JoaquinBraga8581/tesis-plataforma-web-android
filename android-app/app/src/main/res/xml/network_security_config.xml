@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Configuración para tu dominio -->
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">perfectaimagen.com</domain>
+        <trust-anchors>
+            <certificates src="@raw/perfectaimagen"/>
+            <certificates src="system" />
+            <!-- Certificados agregados por el usuario (solo en debug) -->
+            <certificates src="user" />
+        </trust-anchors>
+    </domain-config>
+
+</network-security-config>
